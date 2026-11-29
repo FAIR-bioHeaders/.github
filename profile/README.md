@@ -44,6 +44,7 @@ It is an early release; its rule catalogue is under review.
 | [FHGFF3](https://github.com/FAIR-bioHeaders/FHGFF3) | Development of the FHGFF3 header. Its inherited GFF feature-model tree has separate provenance and reuse restrictions. |
 | [FHGM-Specification](https://github.com/FAIR-bioHeaders/FHGM-Specification) | Development of native gene-model metadata; distinct from the GFF3 header. |
 | [Tools-R](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Tools-R), [Tools-JavaScript](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Tools-JavaScript), [Tools-Java](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Tools-Java), [Tools-Julia](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Tools-Julia) | Language-specific libraries; use each repository’s installation instructions and supported operations. |
+| [FAIR-bioHeader-Tools-Janeway-Plugin](https://github.com/FAIR-bioHeaders/FAIR-bioHeader-Tools-Janeway-Plugin) | Planned Janeway integration for revision-aware FH* submission verification and reviewed publication metadata. Developed here before submission to the Janeway team; currently a planning scaffold, not an installable or endorsed plugin. |
 | [FHR-Citation](https://github.com/FAIR-bioHeaders/FHR-Citation) | Citation information and BibTeX entries for FHR resources. |
 | [fair-bioheaders.github.io](https://github.com/FAIR-bioHeaders/fair-bioheaders.github.io) | Source for the project website at fhref.org. |
 
