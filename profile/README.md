@@ -15,8 +15,8 @@ support matrix; a published schema does not imply support in every tool.
 
 1. Visit [fhref.org](https://fhref.org/) for project documentation and web tools.
 2. Explore the [FAIR-bioHeaders specifications](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Specification),
-   including its [field reference](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Specification/blob/main/docs/FORMAT.md)
-   and [minimal metadata example](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Specification/blob/main/examples/minimal.fhr.json).
+   including its [field reference](https://raw.githubusercontent.com/FAIR-bioHeaders/FAIR-bioHeaders-Specification/main/docs/FORMAT.md)
+   and [minimal metadata example](https://raw.githubusercontent.com/FAIR-bioHeaders/FAIR-bioHeaders-Specification/main/examples/minimal.fhr.json).
 3. Use [FAIR-bioHeaders Tools](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Tools)
    to convert and validate metadata, attach it to sequence files, and verify file
    checksums. The package is called `fair-bioheaders` and the CLI is `bioheaders`:
@@ -34,16 +34,21 @@ It is an early release; its rule catalogue is under review.
 
 | Project | Purpose |
 | --- | --- |
+| **Specifications** | |
 | [FAIR-bioHeaders-Specification](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Specification) | Publication authority for FHR, FHP, FHT, FHGFF3 and native FHGM: schemas, shared core, format rules, examples, and conformance suite. Formerly FHR-Specification. |
 | [FHR-Specification](https://github.com/FAIR-bioHeaders/FHR-Specification), [FHP-Specification](https://github.com/FAIR-bioHeaders/FHP-Specification), [FHT-Specification](https://github.com/FAIR-bioHeaders/FHT-Specification), [FHGFF3](https://github.com/FAIR-bioHeaders/FHGFF3), [FHGM-Specification](https://github.com/FAIR-bioHeaders/FHGM-Specification) | Development repositories for reference genome (FHR), protein FASTA (FHP), transcriptome (FHT), GFF3 annotation (FHGFF3), and native gene-model (FHGM) metadata. Released contracts live in FAIR-bioHeaders-Specification. FHGFF3’s inherited GFF feature-model tree has separate provenance and reuse restrictions; native FHGM is distinct from the GFF3 header. |
-| [FAIR-bioHeaders-Tools](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Tools) | Metadata conversion and validation, sequence header tools, and checksum verification. Formerly FHR-File-Converter. |
-| [gff3-validator](https://github.com/FAIR-bioHeaders/gff3-validator) | GFF3 syntax, structure, and Sequence Ontology checks through a web interface, CLI, and library. Early release. |
+| **Tools and integrations** | |
+| [FAIR-bioHeaders-Tools](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Tools) | Shared Rust core for metadata and sequence-header operations, transitioning toward a fully Rust implementation. Consult implemented capabilities and migration status. Formerly FHR-File-Converter. |
+| [Tools-Python](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Tools-Python), [Tools-R](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Tools-R), [Tools-Julia](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Tools-Julia), [Tools-Perl](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Tools-Perl) | Language wrappers for the shared Rust core, at their documented implementation stages. Tools-Python also maintains the Python toolkit and temporary application bridge during migration. Consult each repository’s installed support and compatibility matrix. |
+| [Tools-JavaScript](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Tools-JavaScript) | Independent JavaScript implementation; does not use the Rust backend. Consult its supported operations and installation instructions. |
 | [FAIR-bioHeaders-Nextflow](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Nextflow) | Nextflow DSL2 modules and workflow examples; consult its tested support matrix and pinned dependencies. |
-| [Tools-R](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Tools-R), [Tools-JavaScript](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Tools-JavaScript), [Tools-Julia](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Tools-Julia), [Tools-Perl](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Tools-Perl) | Language-specific libraries; use each repository’s installation instructions and supported operations. |
-| [Tools-Java](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Tools-Java) | **Archived.** Historical Java implementation retained for reference; no ongoing development. |
 | [FAIR-bioHeader-Tools-Janeway-Plugin](https://github.com/FAIR-bioHeaders/FAIR-bioHeader-Tools-Janeway-Plugin) | Planned Janeway integration for revision-aware FH* submission verification and reviewed publication metadata. Developed here before submission to the Janeway team; currently a planning scaffold, not an installable or endorsed plugin. |
-| [FHR-Citation](https://github.com/FAIR-bioHeaders/FHR-Citation) | Citation information and BibTeX entries for FHR resources. |
+| [gff3-validator](https://github.com/FAIR-bioHeaders/gff3-validator) | GFF3 syntax, structure, and Sequence Ontology checks through a web interface, CLI, and library. Early release. |
+| **Administration and project resources** | |
 | [fair-bioheaders.github.io](https://github.com/FAIR-bioHeaders/fair-bioheaders.github.io) | Source for the project website at fhref.org. |
+| [FHR-Citation](https://github.com/FAIR-bioHeaders/FHR-Citation) | Citation information and BibTeX entries for FHR resources. |
+| **Archived** | |
+| [Tools-Java](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Tools-Java) | **Archived.** Historical Java implementation retained for reference; no ongoing development. |
 
 See each repository for its supported formats, installation instructions,
 development status, and licensing.
