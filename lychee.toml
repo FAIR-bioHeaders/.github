@@ -10,6 +10,11 @@ accept = ["200..=299", "429"]
 # Check local files and HTTP(S), without sending email verification requests.
 exclude = ['^mailto:']
 
+# GitHub blob HTML intermittently returns 503; remap to raw content which
+# verifies the same pinned content and is more stable for link checking.
 # OUP blocks automated requests after this DOI redirects (HTTP 403).
 # Verify this exact paper's DOI record through Crossref instead.
-remap = ['^https://doi\.org/10\.1093/bib/bbae122$ https://api.crossref.org/works/10.1093/bib/bbae122']
+remap = [
+  '^https://github\.com/([^/]+)/([^/]+)/blob/([^/]+)/(.*)$ https://raw.githubusercontent.com/$1/$2/$3/$4',
+  '^https://doi\.org/10\.1093/bib/bbae122$ https://api.crossref.org/works/10.1093/bib/bbae122',
+]
