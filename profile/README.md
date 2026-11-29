@@ -15,8 +15,8 @@ support matrix; a published schema does not imply support in every tool.
 
 1. Visit [fhref.org](https://fhref.org/) for project documentation and web tools.
 2. Explore the [FAIR-bioHeaders specifications](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Specification),
-   including its [field reference](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Specification/blob/main/docs/FORMAT.md)
-   and [minimal metadata example](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Specification/blob/main/examples/minimal.fhr.json).
+   including its [field reference](https://raw.githubusercontent.com/FAIR-bioHeaders/FAIR-bioHeaders-Specification/main/docs/FORMAT.md)
+   and [minimal metadata example](https://raw.githubusercontent.com/FAIR-bioHeaders/FAIR-bioHeaders-Specification/main/examples/minimal.fhr.json).
 3. Use [FAIR-bioHeaders Tools](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Tools)
    to convert and validate metadata, attach it to sequence files, and verify file
    checksums. The package is called `fair-bioheaders` and the CLI is `bioheaders`:
