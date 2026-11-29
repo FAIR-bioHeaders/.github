@@ -9,8 +9,7 @@ direction is being ported to each live repository entry point; this organization
 profile file is not inherited automatically by other repositories. It restricts
 agent actions and grants no authority to edit another owner’s guidance.
 
-Agents must never merge PRs, enable auto-merge, enter merge queues, use a merge
-proxy, or push directly to the default branch instead of merging a PR. A human
+Agents may merge only under the default gates and explicit human overrides in docs/AGENT-MERGE-POLICY.md; they must not enable unattended auto-merge, enter queues that could merge an unverified head, use a merge proxy, or push directly to the default branch. A human
 performs the merge. Model review grants no agent merge authority; preserve
 platform protections and never forge approval or bypass permissions.
 
