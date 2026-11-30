@@ -22,7 +22,7 @@ publish public content without the required authorization.
 
 ## Inventory snapshot (2026-11-30)
 
-- `profile/README.md` - public org profile. Currently describes FHR, tools, gff3-validator, Nextflow prototype, spec repos, citation. It does not yet describe the Rust-core/wrapper split or wrapper registries.
+- `profile/README.md` - public org profile. Already describes FHR, shared Rust core transition, language wrappers (R/Julia/Perl/Python/JS independent) and archived Java; also includes sponsorship/support and citation sections. It does **not** yet provide registry-destination links or staged release wording for wrapper registries.
 - `README.md` (repo root) - points to profile.
 - `.github/workflows/documentation.yml` - docs checks exist; confirm scope before relying on it for future profile PRs.
 - Live guidance: `AGENTS.md` in repo.
