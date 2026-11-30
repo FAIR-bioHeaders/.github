@@ -66,6 +66,10 @@ for the release you used where available. These links identify software/specific
 the registered title and license of the particular record you cite. [FHR-Citation](https://github.com/FAIR-bioHeaders/FHR-Citation)
 maintains machine-readable citation entries.
 
+## Support FAIR BioHeaders
+
+Sponsorship helps us maintain the infrastructure and tooling required to keep biological metadata portable and sustainable. Support the project via [GitHub Sponsors](https://github.com/sponsors/FAIR-bioHeaders).
+
 ## Get involved
 
 Report problems, suggest metadata improvements, or contribute examples and code
