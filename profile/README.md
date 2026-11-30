@@ -48,7 +48,7 @@ It is an early release; its rule catalogue is under review.
 | [fair-bioheaders.github.io](https://github.com/FAIR-bioHeaders/fair-bioheaders.github.io) | Source for the project website at fhref.org. |
 | [FHR-Citation](https://github.com/FAIR-bioHeaders/FHR-Citation) | Citation information and BibTeX entries for FHR resources. |
 | **Archived** | |
-| [Tools-Java](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Tools-Java) | **Archived.** Historical Java implementation retained for reference; no ongoing development. |
+| [Tools-Java — archived](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Tools-Java) | Archived. Historical Java implementation retained for reference; no longer actively developed or supported. |
 
 See each repository for its supported formats, installation instructions,
 development status, and licensing.
