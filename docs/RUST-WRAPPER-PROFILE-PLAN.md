@@ -76,6 +76,18 @@ publish public content without the required authorization.
 - Tools capability evidence: [FAIR-bioHeaders-Tools#211](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Tools/issues/211).
 - Python docs: [Tools-Python#3](https://github.com/FAIR-bioHeaders/FAIR-bioHeaders-Tools-Python/issues/3).
 
+## Remaining #14 acceptance items (not completed by this PR)
+
+This PR adds a bounded planning artifact; it does **not** by itself satisfy full #14 acceptance.
+
+| Remaining item | Why unresolved | Needed evidence / decision |
+| --- | --- | --- |
+| Concrete maintained documentation destinations | Plan lists categories, not canonical URLs for every wrapper doc/POD surface. | Maintainers confirm canonical doc URLs (Python docs, R docs/pkgdown/README, Julia docs, Perl POD) when maintained. |
+| Concrete registry package identities/destinations | Package names/pages must be verified before public claims. | Verified PyPI/CRAN/Julia General/CPAN project pages and exact versions from release evidence (#4/#31/#23/#4-Perl). |
+| Owner for later profile updates | Criterion 3 requires owner assignment. | Maintainer assignment recorded in issue/PR. |
+| Future profile README implementation PR | Planning only here; no `profile/README.md` edit. | Separate PR with review, green CI, explicit publication authorization, and post-merge readback. |
+| Cross-check against Tools #211 capability matrix | Coordination named, not executed. | Confirm shared role/install wording agrees with Tools #211 and wrapper docs. |
+
 ## Publication/merge gate
 
 Any PR that updates `profile/README.md` publishes public org-profile content after merge.
