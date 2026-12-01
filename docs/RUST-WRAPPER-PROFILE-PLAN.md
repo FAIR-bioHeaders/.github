@@ -15,7 +15,7 @@ Historical consumer inventory (closed, do not reopen): [FAIR-bioHeaders-Tools#21
 | Tools-Python | PyPI | Published package exists | `fair-bioheaders` 0.14.0 on PyPI checked 2026-12-01 (`https://pypi.org/project/fair-bioheaders/` returned 200). Existing names/versions/DOI lineages preserved; Rust publication does not rename or republish Python history. |
 | Tools-R | CRAN | Intended; **not yet published** | CRAN package `FAIRbioHeadersTools` not found on CRANDB 2026-12-01 (404). `DESCRIPTION` shows Package FAIRbioHeadersTools Version 0.1.0. |
 | Tools-Perl | CPAN | Intended; **not yet published** | `Bio-FairHeaders` not found on MetaCPAN 2026-12-01 (404). Perl repo default branch is `licensing-guidance-perl`; packaging identity needs confirmation before publication claims. |
-| Tools-Julia | General registry (JuliaPackages discovery) | Intended; **not yet registered** | `FairBioHeaders` not found in General registry path checked 2026-12-01 (404). `Project.toml` shows name FAIRBioHeaders uuid f3408912-9baf-4073-ad3f-ef1cab950432 version 0.1.0. JuliaPackages discovery follows General registration. |
+| Tools-Julia | General registry (JuliaPackages discovery) | Intended; **not yet registered** | `FAIRBioHeaders` not found at General registry path `F/FAIRBioHeaders` checked 2026-12-01 (404). `Project.toml` shows name FAIRBioHeaders uuid f3408912-9baf-4073-ad3f-ef1cab950432 version 0.1.0. JuliaPackages discovery follows General registration. |
 
 Sources: [Cargo publishing](https://doc.rust-lang.org/cargo/reference/publishing.html), [Julia package registration](https://pkgdocs.julialang.org/v1/creating-packages/#Registering-packages), #205 registry-routing comment 2026-12-01.
 
